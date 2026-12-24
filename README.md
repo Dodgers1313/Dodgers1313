@@ -10,7 +10,12 @@ I build practical software, experiment with hardware, and explore what's possibl
 
 A current area of interest is connecting AI assistants to the physical world through cameras, speech, sensors, and wearable devices.
 
-## Featured projects
+## Hardware builds
+
+- **Freezer door alarm** — a custom circuit board built around the Seeed Studio XIAO ESP32C3, with battery power and a magnetic reed switch for door detection.
+- **Low-power e-paper display** — a Seeed Studio XIAO ESP32-based screen project designed for periodic Wi-Fi updates and low-power operation.
+
+## Featured software projects
 
 | Project | What it does |
 | :--- | :--- |
